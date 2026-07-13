@@ -22,7 +22,7 @@ AgroShield is an enterprise-grade computer vision pipeline leveraging deep trans
 ### 1. Environment Setup
 ```bash
 # Clone the repository
-git clone [https://github.com/YOUR_USERNAME/crop-disease-prediction.git](https://github.com/YOUR_USERNAME/crop-disease-prediction.git)
+git clone [https://github.com/YOUR_USERNAME/crop-disease-prediction.git](https://github.com/neerajkumar018/crop-disease-prediction.git)
 cd crop-disease-prediction
 
 # Create and activate virtual environment
